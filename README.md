@@ -17,6 +17,9 @@ I’m interested in how data can uncover hidden patterns, explain outcomes, and 
 
 ### Selected Projects
 
+**[finma-rag-assistant](https://github.com/JananthanU/finma-rag-assistant)**  
+Retrieval-augmented generation on four FINMA circulars. Answers questions about Swiss banking regulation in German, cites the margin number behind every answer and refuses if there is no basis. Built with LangChain, Chroma, FastAPI and a local language model. On 20 test questions, prompt and search changes reduced wrong refusals from 8 to 3 of 16, and all 4 unanswerable questions are refused. GitHub Actions stops if the search quality drops.
+
 **[causal-inference-heart-catheter-mortality](https://github.com/JananthanU/causal-inference-heart-catheter-mortality)**   
 Estimated effect of right heart catheterization on 30-day mortality in 5'735 ICU patients from the SUPPORT study, using a causal forest, doubly robust AIPW and overlap weights. Adjustment reduces the raw difference from 7.4 to 3.5 percentage points. A sensitivity analysis benchmarked against randomized trials estimates that an unmeasured confounder 1.2 times as strong as all recorded diagnosis variables combined could explain the remaining difference.
 
